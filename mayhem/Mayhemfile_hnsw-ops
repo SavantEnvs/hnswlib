@@ -1,0 +1,7 @@
+project: savantenvs/hnswlib
+target: hnsw-ops
+
+cmds:
+  - cmd: /mayhem/build/fuzz/fuzz_hnsw_ops
+    libfuzzer: true
+    timeout: 5

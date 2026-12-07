@@ -1,0 +1,7 @@
+project: savantenvs/hnswlib
+target: stop-condition-search
+
+cmds:
+  - cmd: /mayhem/build/fuzz/fuzz_stop_condition
+    libfuzzer: true
+    timeout: 5

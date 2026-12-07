@@ -1,0 +1,12 @@
+project: savantenvs/hnswlib
+target: hnsw-load-index
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hnsw-load-index/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/fuzz_hnsw_load
+    libfuzzer: true
+    timeout: 30
+    env:
+      MFUZZ_COMPAT_LEVEL: '1'
